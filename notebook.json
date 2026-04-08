@@ -1,0 +1,21 @@
+{
+  "name": "The Growth Mindset",
+  "repository": "Ajay-Resources",
+  "organization": "Ajay-Resources",
+  "category": "learning",
+  "type": "knowledge-notebook",
+  "description": "Learning strategies, educational insights, and development frameworks",
+  "tags": [
+    "notebook",
+    "knowledge",
+    "insights",
+    "learning",
+    "ajay-resources"
+  ],
+  "version": "1.0.0",
+  "created": "2026-04-08",
+  "updated": "2026-04-08",
+  "license": "MIT",
+  "author": "Ajay Prajapat",
+  "status": "active"
+}
